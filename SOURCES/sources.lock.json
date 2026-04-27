@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Data-OptList-0.114.tar.gz",
+      "gost12": "6e220a5b24eebec68870d9f46eaa11db9d4732dc1ddf8bf9778d05abad623913",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Data-OptList-0.114.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/modules/by-module/Data/Data-OptList-0.114.tar.gz",
+      "sha256": "9fd1093b917a21fb79ae1607db53d113b4e0ad8fe0ae776cb077a7e50044fdf3",
+      "size": 19891,
+      "token": "https://cpan.metacpan.org/modules/by-module/Data/Data-OptList-0.114.tar.gz",
+      "wanted": "Data-OptList-0.114.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Data-OptList",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.114-1",
+    "name": "perl-Data-OptList",
+    "release": "1",
+    "version": "0.114"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Data-OptList.spec",
+    "gost12": "b47277763a0dd973f9d2f240bbacb0db8673ffbb02a15f37587ac9428e9ed994",
+    "preprocessed_sha256": "8355d2bec55ad81c7761b04b2c03f1dfeafed3da9c1c786c9201f70d7eda4fec",
+    "sha256": "ac9d0fddccc175b2a5e429a68c411c70a803dd300b7f0e7f139250615b97c9c4"
+  }
+}
